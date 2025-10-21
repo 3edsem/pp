@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,15 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { ContactForm } from "../contact-form";
+import { Github, Linkedin, Mail } from "lucide-react";
+import Link from "next/link";
+
+const socialLinks = [
+  { icon: Linkedin, href: "#", name: "LinkedIn" },
+  { icon: Github, href: "#", name: "GitHub" },
+  { icon: Mail, href: "mailto:shashankgowdar2406@gmail.com", name: "Email" },
+];
+
 
 export function HeroSection() {
   return (
@@ -48,6 +58,15 @@ export function HeroSection() {
               </DialogHeader>
               <div className="pt-4">
                 <ContactForm />
+                <div className="flex justify-center space-x-4 mt-6">
+                  {socialLinks.map((social) => (
+                    <Button key={social.name} asChild variant="outline" size="icon">
+                      <Link href={social.href} target="_blank" aria-label={social.name}>
+                        <social.icon className="w-5 h-5" />
+                      </Link>
+                    </Button>
+                  ))}
+                </div>
               </div>
             </DialogContent>
           </Dialog>

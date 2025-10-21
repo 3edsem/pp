@@ -9,16 +9,19 @@ type TypingEffectProps = {
   speed?: number;
 };
 
-export function TypingEffect({ text, className, speed = 100 }: TypingEffectProps) {
+export function TypingEffect({ text, className, speed = 1000 }: TypingEffectProps) {
   const [displayedText, setDisplayedText] = useState('');
-  
+  const phrases = text.split('. ').map((phrase, index, arr) => index < arr.length -1 ? phrase + '.' : phrase);
+
   useEffect(() => {
-    setDisplayedText(''); // Reset on text change
-    let i = 0;
+    setDisplayedText(''); 
+    let phraseIndex = 0;
+    
     const intervalId = setInterval(() => {
-      setDisplayedText(text.substring(0, i + 1));
-      i++;
-      if (i > text.length) {
+      if (phraseIndex < phrases.length) {
+        setDisplayedText(phrases.slice(0, phraseIndex + 1).join(' '));
+        phraseIndex++;
+      } else {
         clearInterval(intervalId);
       }
     }, speed);
@@ -27,7 +30,7 @@ export function TypingEffect({ text, className, speed = 100 }: TypingEffectProps
   }, [text, speed]);
 
   return (
-    <p className={cn("relative", className)}>
+    <p className={cn("relative min-h-[1.5em]", className)}>
       {displayedText}
       <span className="animate-blink h-[80%] w-[2px] bg-foreground absolute right-0 top-[10%]" />
     </p>

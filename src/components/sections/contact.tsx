@@ -12,7 +12,7 @@ const socialLinks = [
 
 export function ContactSection() {
   return (
-    <footer id="contact" className="py-24 sm:py-32">
+    <section id="contact" className="py-24 sm:py-32">
       <AnimatedDiv className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Get In Touch</h2>
         <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
@@ -36,9 +36,6 @@ export function ContactSection() {
           </div>
         </div>
       </AnimatedDiv>
-      <div className="text-center mt-20 pt-8 border-t">
-        <p className="text-sm text-muted-foreground">© {new Date().getFullYear()} Shashank GOWDA L R. All Rights Reserved.</p>
-      </div>
-    </footer>
+    </section>
   );
 }

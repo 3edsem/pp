@@ -21,28 +21,28 @@ export function AboutSection() {
     <section id="about" className="py-24 sm:py-32 bg-secondary/50 dark:bg-card">
       <AnimatedDiv className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">About Me</h2>
-        <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
-          <div className="flex-shrink-0">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16 items-center">
+          <div className="lg:col-span-1 flex justify-center">
             {aboutImage && (
               <Image
                 src={aboutImage.imageUrl}
                 alt={aboutImage.description}
-                width={240}
-                height={240}
+                width={280}
+                height={280}
                 data-ai-hint={aboutImage.imageHint}
                 className="rounded-full object-cover aspect-square shadow-lg border-4 border-background"
               />
             )}
           </div>
-          <div className="max-w-2xl text-center md:text-left">
+          <div className="lg:col-span-2 text-center lg:text-left">
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
               I’m a passionate Computer Science student and Python Backend Developer, skilled in Flask, FastAPI, and building efficient REST APIs. I enjoy exploring Machine Learning and leveraging Cloud technologies like Google Cloud and Vertex AI to build scalable, intelligent systems.
             </p>
             <div>
               <h3 className="text-xl font-semibold mb-4">My Skills</h3>
-              <div className="flex flex-wrap gap-2 justify-center md:justify-start">
+              <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
                 {skills.map((skill) => (
-                  <Badge key={skill} variant="secondary" className="text-sm px-3 py-1 bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary-foreground/80 border-none">
+                  <Badge key={skill} variant="secondary" className="text-sm px-4 py-2 bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary-foreground/80 border-primary/20 border">
                     {skill}
                   </Badge>
                 ))}

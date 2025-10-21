@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { TypingEffect } from "../typing-effect"
 
 export function HeroSection() {
   return (
@@ -9,9 +10,10 @@ export function HeroSection() {
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
             Shashank GOWDA L R
           </h1>
-          <p className="mt-4 text-lg md:text-2xl text-muted-foreground">
-            💡 Think. 💻 Code. 🚀 Deploy.
-          </p>
+          <TypingEffect
+            text="💡 Think. 💻 Code. 🚀 Deploy."
+            className="mt-4 text-lg md:text-2xl text-muted-foreground"
+          />
         </div>
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up [animation-delay:300ms]">
           <Button asChild size="lg" className="bg-gradient-to-r from-primary to-accent text-primary-foreground hover:opacity-90 transition-opacity shadow-lg rounded-full px-8 py-6 text-base">

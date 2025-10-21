@@ -34,23 +34,20 @@ export function ExperienceSection() {
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">My Journey</h2>
         <div className="relative max-w-3xl mx-auto">
-          <div className="absolute left-1/2 -translate-x-1/2 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
+          <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
           <div className="space-y-12">
             {timelineEvents.map((event, index) => (
               <AnimatedDiv key={index}>
-                <div className="relative group">
-                  <div className="flex items-center" style={{ flexDirection: index % 2 === 0 ? 'row' : 'row-reverse' }}>
-                    <div className="w-1/2 p-4">
-                      <div className={`text-left ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                        <p className="text-sm text-muted-foreground">{event.date}</p>
-                        <h3 className="text-lg font-semibold mt-1">{event.title}</h3>
-                        <p className="text-sm text-muted-foreground mt-1">{event.description}</p>
-                      </div>
+                <div className="relative flex items-start gap-6 group">
+                  <div className="w-8 h-8 absolute left-4 md:left-1/2 -translate-x-1/2 bg-background border-2 border-primary rounded-full flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
+                    <event.icon className="w-4 h-4 text-primary" />
+                  </div>
+                  <div className={`w-full md:w-1/2 p-4 rounded-lg bg-card/50 shadow-sm transition-all duration-300 group-hover:shadow-md ${index % 2 === 0 ? 'md:ml-auto md:text-left' : 'md:mr-auto md:text-left md:ml-0'}`}>
+                    <div className="ml-10 md:ml-0">
+                      <p className="text-sm text-muted-foreground">{event.date}</p>
+                      <h3 className="text-lg font-semibold mt-1">{event.title}</h3>
+                      <p className="text-sm text-muted-foreground mt-1">{event.description}</p>
                     </div>
-                    <div className="w-8 h-8 absolute left-1/2 -translate-x-1/2 bg-background border-2 border-primary rounded-full flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
-                      <event.icon className="w-4 h-4 text-primary" />
-                    </div>
-                    <div className="w-1/2 p-4"></div>
                   </div>
                 </div>
               </AnimatedDiv>

@@ -50,7 +50,8 @@ export function AboutSection() {
                       </Badge>
                     ))}
                   </div>
-                </CardContent>
+                </div>
+              </CardContent>
             </div>
           </div>
         </Card>

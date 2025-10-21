@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "about-photo",
+      "description": "A professional photo of Shashank.",
+      "imageUrl": "https://images.unsplash.com/photo-1684919556999-a42d37ffccc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxMDU3NTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "project-fraud-detection",
+      "description": "Abstract visualization of data and security for a fraud detection system.",
+      "imageUrl": "https://images.unsplash.com/photo-1488229297570-58520851e868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMHNlY3VyaXR5fGVufDB8fHx8MTc2MTAxODU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data security"
+    },
+    {
+      "id": "project-littering-management",
+      "description": "Image representing computer vision detecting trash on a street.",
+      "imageUrl": "https://images.unsplash.com/photo-1649877508777-1554357604eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wdXRlciUyMHZpc2lvbnxlbnwwfHx8fDE3NjEwNjk4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer vision"
+    },
+    {
+      "id": "project-expense-tracker",
+      "description": "A clean UI showing charts and graphs for an expense tracker.",
+      "imageUrl": "https://images.unsplash.com/photo-1554260570-c7068c223285?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaW5hbmNpYWwlMjBhcHB8ZW58MHx8fHwxNzYxMDY5ODI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial app"
+    }
+  ]
 }

@@ -1,0 +1,42 @@
+Shashank GOWDA L R
+Python Backend Developer
+
+Contact:
+shashankgowdar2406@gmail.com | LinkedIn | GitHub
+
+---
+
+Summary:
+A passionate Computer Science student and Python Backend Developer with expertise in Flask, FastAPI, and building efficient REST APIs. Experienced in leveraging cloud technologies like Google Cloud and Vertex AI to create scalable and intelligent systems. Strong interest in Machine Learning and its practical applications.
+
+---
+
+Skills:
+- Languages: Python, Java, C++
+- Backend: Flask, FastAPI, Spring Boot
+- Databases: SQL (MySQL, PostgreSQL), NoSQL
+- APIs: REST, GraphQL
+- Cloud: Google Cloud Platform (GCP), Vertex AI, Firebase
+- DevOps: Docker, Git, CI/CD
+- Machine Learning: Scikit-learn, TensorFlow, Pandas
+
+---
+
+Experience:
+Python Backend Developer Intern
+- Developed and maintained REST APIs using Flask for web applications.
+- Integrated databases and implemented data models.
+- Collaborated with front-end developers to deliver features.
+
+---
+
+Projects:
+- Smart Financial Fraud Detection System
+- Littering Management System
+- Personal Expense Tracker
+
+---
+
+Education:
+B.E. in Computer Science and Engineering
+East West Institute of Technology (2020 - Present)

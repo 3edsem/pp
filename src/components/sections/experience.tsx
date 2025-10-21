@@ -41,7 +41,7 @@ export function ExperienceSection() {
                 <div className="absolute left-1/2 -translate-x-1/2 w-8 h-8 bg-background border-2 border-primary rounded-full flex items-center justify-center z-10">
                   <event.icon className="w-4 h-4 text-primary" />
                 </div>
-                <div className={`w-[calc(50%-1rem)] ${index % 2 === 0 ? 'pr-8 text-right' : 'pl-8 ml-auto text-left'}`}>
+                <div className={`w-[calc(50%-2rem)] ${index % 2 === 0 ? 'pr-8 text-right' : 'pl-8 ml-auto text-left'}`}>
                   <p className="text-sm text-muted-foreground">{event.date}</p>
                   <h3 className="text-lg font-semibold mt-1">{event.title}</h3>
                   <p className="text-sm text-muted-foreground mt-1">{event.description}</p>

@@ -18,7 +18,6 @@ import Link from "next/link";
 const socialLinks = [
   { icon: Linkedin, href: "#", name: "LinkedIn" },
   { icon: Github, href: "#", name: "GitHub" },
-  { icon: Mail, href: "mailto:shashankgowdar2406@gmail.com", name: "Email" },
 ];
 
 

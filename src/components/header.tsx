@@ -7,7 +7,7 @@ import { Menu, X } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { Button } from "./ui/button"
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "./ui/sheet"
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription, SheetTrigger } from "./ui/sheet"
 
 const navItems = [
   { href: "#about", label: "About" },
@@ -29,13 +29,13 @@ export function Header() {
   }, [])
 
   const NavLinks = ({ className }: { className?: string }) => (
-    <nav className={cn("flex items-center gap-2 md:gap-4", className)}>
+    <nav className={cn("flex items-center gap-4 md:gap-6", className)}>
       {navItems.map((item) => (
         <Link
           key={item.href}
           href={item.href}
           onClick={() => setIsMobileMenuOpen(false)}
-          className="text-sm font-medium text-foreground/80 transition-colors hover:text-foreground"
+          className="text-base font-medium text-foreground/80 transition-colors hover:text-foreground"
         >
           {item.label}
         </Link>
@@ -75,6 +75,7 @@ export function Header() {
                     Shashank
                   </Link>
                 </SheetTitle>
+                <SheetDescription className="sr-only">Main navigation menu</SheetDescription>
               </SheetHeader>
               <div className="p-6 h-full flex flex-col">
                 <div className="flex flex-col gap-6 mt-8">

@@ -1,16 +1,6 @@
 import Image from "next/image";
-import { Badge } from "@/components/ui/badge";
 import { AnimatedDiv } from "../animated-div";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-
-const skills = [
-  "Python",
-  "Flask",
-  "FastAPI",
-  "Machine Learning",
-  "Google Cloud",
-  "Vertex AI",
-];
 
 export function AboutSection() {
   const aboutPhoto = PlaceHolderImages.find(p => p.id === 'about-photo');
@@ -46,16 +36,6 @@ export function AboutSection() {
                     <p className="text-lg text-foreground font-semibold italic">
                         My motto is simple — 💡 Think. 💻 Code. 🚀 Deploy.
                     </p>
-                </div>
-            
-                <div className="mt-12">
-                    <div className="flex flex-wrap justify-center md:justify-start gap-3">
-                        {skills.map((skill) => (
-                        <Badge key={skill} variant="outline" className="text-base px-4 py-1 border-primary/50 bg-primary/10 text-primary/90 rounded-full shadow-sm hover:bg-primary/20 transition-all duration-300">
-                            {skill}
-                        </Badge>
-                        ))}
-                    </div>
                 </div>
             </div>
         </div>

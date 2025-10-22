@@ -60,7 +60,7 @@ export function HeroSection() {
                 size="lg"
                 className="bg-transparent/10 border-2 border-muted-foreground/50 text-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent rounded-full px-8 py-6 text-base font-bold backdrop-blur-sm transition-all duration-300"
               >
-                <a href="/resume.txt" download="Shashank_Gowda_Resume.txt">
+                <a href="/resume.pdf" download="Shashank_Gowda_Resume.pdf">
                   <FileText className="mr-2" /> Download Resume
                 </a>
               </Button>

@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Button } from "@/components/ui/button";
@@ -79,7 +80,7 @@ export function HeroSection() {
             </div>
           </AnimatedDiv>
           
-          <AnimatedDiv className="relative hidden md:flex justify-center items-center" animation="fade-in">
+          <AnimatedDiv className="relative flex justify-center items-center mt-8 md:mt-0" animation="fade-in">
               <div className="relative w-72 h-72 lg:w-96 lg:h-96">
                 <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl animate-pulse"></div>
                 <Image 
@@ -95,7 +96,7 @@ export function HeroSection() {
                 <FloatingIcon icon={BrainCircuit} className="top-1/4 right-0 animate-float [animation-delay:-2s]" />
                 <FloatingIcon icon={Cloud} className="bottom-1/4 left-[-10%] animate-float [animation-delay:-4s]" />
                 <div className="absolute text-accent/50 bottom-0 right-0 animate-float [animation-delay:-1s]">
-                   <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-python"><path d="M10.2 3.9c-1.8.8-3.1 2.3-3.1 4.2 0 1.9.9 3.5 2.5 4.5.3.2.5.3.8.3s.5-.1.8-.3c1.6-1 2.5-2.6 2.5-4.5 0-1.9-1.3-3.4-3.1-4.2zM13.8 20.1c1.8-.8 3.1-2.3 3.1-4.2 0-1.9-.9-3.5-2.5-4.5-.3-.2-.5-.3-.8-.3s-.5.1-.8.3c-1.6 1-2.5 2.6-2.5 4.5 0 1.9 1.3 3.4 3.1 4.2z"/><path d="M3.9 10.2c-.8 1.8-2.3 3.1-4.2 3.1h0c-1.9 0-3.5-.9-4.5-2.5-.2-.3-.3-.5-.3-.8s.1-.5.3-.8c1-1.6 2.6-2.5 4.5-2.5h0c1.9 0 3.4 1.3 4.2 3.1zM20.1 13.8c.8-1.8 2.3-3.1 4.2-3.1h0c1.9 0 3.5.9 4.5 2.5.2.3.3.5.3.8s-.1.5-.3.8c-1 1.6-2.6 2.5-4.5 2.5h0c-1.9 0-3.4-1.3-4.2-3.1z"/><path d="M12 3V1m0 22v-2m-9-9H1m22 0h-2"/></svg>
+                   <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-python"><path d="M10.2 3.9c-1.8.8-3.1 2.3-3.1 4.2 0 1.9.9 3.5 2.5 4.5.3.2.5.3.8.3s.5-.1.8-.3c1.6-1 2.5-2.6 2.5-4.5 0-1.9-1.3-3.4-3.1-4.2zM13.8 20.1c1.8-.8 3.1-2.3 3.1-4.2 0-1.9-.9-3.5-2.5-4.5-.3-.2-.5-.3-.8-.3s-.5.1-.8.3c-1.6 1-2.5 2.6 2.5 4.5 0 1.9 1.3 3.4 3.1 4.2z"/><path d="M3.9 10.2c-.8 1.8-2.3 3.1-4.2 3.1h0c-1.9 0-3.5-.9-4.5-2.5-.2-.3-.3-.5-.3-.8s.1-.5.3-.8c1-1.6 2.6-2.5 4.5-2.5h0c1.9 0 3.4 1.3 4.2 3.1zM20.1 13.8c.8-1.8 2.3-3.1 4.2-3.1h0c1.9 0 3.5.9 4.5 2.5.2.3.3.5.3.8s-.1.5-.3.8c-1 1.6-2.6 2.5-4.5 2.5h0c-1.9 0-3.4-1.3-4.2-3.1z"/><path d="M12 3V1m0 22v-2m-9-9H1m22 0h-2"/></svg>
                 </div>
 
               </div>

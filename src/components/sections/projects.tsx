@@ -65,12 +65,12 @@ const ProjectCard = ({ project, index }: { project: (typeof projects)[0], index:
         <CardFooter className="gap-2">
             <Button asChild className="flex-1 bg-gradient-to-r from-primary to-accent text-primary-foreground hover:opacity-90">
                 <Link href={project.viewUrl}>
-                    <ExternalLink className="mr-2 h-4 w-4" /> View Project
+                    <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
                 </Link>
             </Button>
-            <Button asChild variant="outline" size="icon">
+            <Button asChild variant="outline" className="flex-1">
                 <Link href={project.githubUrl} aria-label="GitHub repository">
-                    <Github className="w-5 h-5" />
+                    <Github className="mr-2 h-4 w-4" /> View Code
                 </Link>
             </Button>
         </CardFooter>

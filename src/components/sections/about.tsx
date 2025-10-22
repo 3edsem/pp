@@ -1,10 +1,7 @@
 import Image from "next/image";
 import { AnimatedDiv } from "../animated-div";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function AboutSection() {
-  const aboutPhoto = PlaceHolderImages.find(p => p.id === 'about-photo');
-
   return (
     <section id="about" className="py-24 sm:py-32">
       <AnimatedDiv className="container mx-auto px-4">
@@ -15,18 +12,16 @@ export function AboutSection() {
         
         <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
             <div className="md:col-span-1 flex justify-center">
-                {aboutPhoto && (
-                    <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-primary/50">
-                        <Image 
-                            src={aboutPhoto.imageUrl}
-                            alt="Shashank Gowda"
-                            width={256}
-                            height={256}
-                            data-ai-hint={aboutPhoto.imageHint}
-                            className="object-cover"
-                        />
-                    </div>
-                )}
+                <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-primary/50">
+                    <Image 
+                        src="/dp.png"
+                        alt="Shashank Gowda"
+                        width={256}
+                        height={256}
+                        data-ai-hint="professional portrait"
+                        className="object-cover"
+                    />
+                </div>
             </div>
 
             <div className="md:col-span-2 text-center md:text-left">

@@ -35,7 +35,7 @@ export function AnimatedBackground() {
   const particles = Array.from({ length: NUM_PARTICLES }, (_, i) => i);
 
   return (
-    <div className="fixed inset-0 -z-10 h-full w-full overflow-hidden bg-gradient-to-br from-background via-blue-900/50 to-background dark:from-secondary dark:via-blue-900/80 dark:to-secondary">
+    <div className="fixed inset-0 -z-10 h-full w-full overflow-hidden bg-gradient-to-br from-background via-blue-900/80 to-background">
       {particles.map((id) => <Particle key={id} id={id} />)}
     </div>
   );

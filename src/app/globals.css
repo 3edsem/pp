@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 220 13% 95%; /* #F0F2F5 */
-    --foreground: 224 39% 10%;
-    --card: 220 13% 100%;
-    --card-foreground: 224 39% 10%;
-    --popover: 220 13% 100%;
-    --popover-foreground: 224 39% 10%;
+    --background: 221 39% 11%; /* #0A0F1F */
+    --foreground: 0 0% 98%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 221 39% 11%;
+    --popover-foreground: 0 0% 98%;
     --primary: 211 100% 50%; /* #007BFF */
     --primary-foreground: 0 0% 100%;
-    --secondary: 221 39% 11%; /* #0A0F1F - used as bg in dark */
-    --secondary-foreground: 0 0% 98%;
-    --muted: 220 9% 45%;
-    --muted-foreground: 220 9% 45%;
+    --secondary: 220 13% 95%;
+    --secondary-foreground: 224 39% 10%;
+    --muted: 223 13% 25%;
+    --muted-foreground: 223 13% 65%;
     --accent: 195 100% 50%; /* #00C9FF */
     --accent-foreground: 224 39% 10%;
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 220 13% 85%;
-    --input: 220 13% 89%;
+    --border: 223 13% 20%;
+    --input: 223 13% 20%;
     --ring: 211 100% 50%;
     --radius: 0.75rem;
   }

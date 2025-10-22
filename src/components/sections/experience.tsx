@@ -18,10 +18,10 @@ const timelineEvents = [
   },
   {
     icon: Briefcase,
-    title: "Backend Development",
-    duration: "2022 – 2024",
+    title: "Frontend Developer Intern",
+    duration: "Mar 2023 – Jun 2023",
     description:
-      "Developed scalable REST APIs using Flask & FastAPI. Integrated ML models and deployed systems using Google Cloud & Vertex AI. Gained experience in building practical backend and AI-driven applications.",
+      "RunShaw Technologies Pvt Ltd, Bengaluru. Developed responsive web interfaces using HTML5, CSS3, Bootstrap, and JavaScript, enhancing interactivity and user experience. Gained hands-on experience with Git workflows and team collaboration.",
   },
   {
     icon: Rocket,

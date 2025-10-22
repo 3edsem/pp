@@ -20,8 +20,8 @@ export function AboutSection() {
                         <Image 
                             src={aboutPhoto.imageUrl}
                             alt="Shashank Gowda"
-                            fill
-                            sizes="(max-width: 768px) 192px, 256px"
+                            width={256}
+                            height={256}
                             data-ai-hint={aboutPhoto.imageHint}
                             className="object-cover"
                         />

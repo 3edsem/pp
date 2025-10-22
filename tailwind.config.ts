@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ['var(--font-inter)', 'sans-serif'],
-        headline: ['var(--font-inter)', 'sans-serif'],
+        body: ['var(--font-open-sans)', 'sans-serif'],
+        headline: ['var(--font-poppins)', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',
@@ -100,6 +100,17 @@ export default {
         'blink': {
           '0%, 100%': { opacity: '1' },
           '50%': { opacity: '0' },
+        },
+        'scroll-down': {
+          '0%': { opacity: '0', transform: 'translateY(-10px)' },
+          '50%': { opacity: '1' },
+          '100%': { opacity: '0', transform: 'translateY(10px)' },
+        },
+        'particle-float': {
+          '0%': { transform: 'translateY(0) translateX(0)', opacity: '0' },
+          '25%': { opacity: '1' },
+          '50%': { opacity: '1' },
+          '100%': { transform: 'translateY(-100vh) translateX(var(--particle-end-x))', opacity: '0' },
         }
       },
       animation: {
@@ -110,6 +121,8 @@ export default {
         'fade-in-up': 'fade-in-up 0.6s ease-out',
         'float': 'float 6s ease-in-out infinite',
         'blink': 'blink 1s step-end infinite',
+        'scroll-down': 'scroll-down 2s ease-out infinite',
+        'particle-float': 'particle-float linear forwards',
       },
     },
   },

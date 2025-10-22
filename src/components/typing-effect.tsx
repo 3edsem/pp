@@ -1,38 +1,53 @@
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { cn } from '@/lib/utils';
 
 type TypingEffectProps = {
-  text: string;
+  phrases: string[];
   className?: string;
   speed?: number;
+  pause?: number;
 };
 
-export function TypingEffect({ text, className, speed = 1000 }: TypingEffectProps) {
+export function TypingEffect({ phrases, className, speed = 50, pause = 2000 }: TypingEffectProps) {
   const [displayedText, setDisplayedText] = useState('');
-  const phrases = text.split('. ').map((phrase, index, arr) => index < arr.length -1 ? phrase + '.' : phrase);
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [charIndex, setCharIndex] = useState(0);
 
   useEffect(() => {
-    setDisplayedText(''); 
-    let phraseIndex = 0;
-    
-    const intervalId = setInterval(() => {
-      if (phraseIndex < phrases.length) {
-        setDisplayedText(phrases.slice(0, phraseIndex + 1).join(' '));
-        phraseIndex++;
-      } else {
-        clearInterval(intervalId);
-      }
-    }, speed);
+    const handleTyping = () => {
+      const currentPhrase = phrases[phraseIndex];
 
-    return () => clearInterval(intervalId);
-  }, [text, speed]);
+      if (isDeleting) {
+        setDisplayedText(currentPhrase.substring(0, charIndex - 1));
+        setCharIndex((prev) => prev - 1);
+      } else {
+        setDisplayedText(currentPhrase.substring(0, charIndex + 1));
+        setCharIndex((prev) => prev + 1);
+      }
+
+      // Finished typing a phrase
+      if (!isDeleting && charIndex === currentPhrase.length) {
+        setTimeout(() => setIsDeleting(true), pause);
+      }
+      
+      // Finished deleting a phrase
+      else if (isDeleting && charIndex === 0) {
+        setIsDeleting(false);
+        setPhraseIndex((prev) => (prev + 1) % phrases.length);
+      }
+    };
+
+    const typingTimeout = setTimeout(handleTyping, isDeleting ? speed / 2 : speed);
+    return () => clearTimeout(typingTimeout);
+  }, [charIndex, isDeleting, phraseIndex, phrases, speed, pause]);
 
   return (
     <p className={cn("relative min-h-[1.5em]", className)}>
-      {displayedText}
-      <span className="animate-blink h-[80%] w-[2px] bg-foreground absolute right-0 top-[10%]" />
+      <span>{displayedText}</span>
+      <span className="animate-blink h-[100%] w-[2px] bg-current absolute right-0 top-[10%] translate-x-1" />
     </p>
   );
 }

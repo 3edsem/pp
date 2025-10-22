@@ -1,12 +1,21 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Poppins, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
 import { AnimatedBackground } from "@/components/animated-background";
 import { ScrollProgress } from "@/components/scroll-progress";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const poppins = Poppins({ 
+  subsets: ["latin"], 
+  weight: ["700"],
+  variable: "--font-poppins" 
+});
+const openSans = Open_Sans({ 
+  subsets: ["latin"], 
+  weight: ["500"],
+  variable: "--font-open-sans" 
+});
 
 export const metadata: Metadata = {
   title: "Shashank's Portfolio",
@@ -20,10 +29,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} font-body antialiased`}>
+      <body className={`${poppins.variable} ${openSans.variable} font-body antialiased`}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
+          defaultTheme="dark"
           enableSystem
           disableTransitionOnChange
         >

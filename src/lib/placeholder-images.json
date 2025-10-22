@@ -8,21 +8,21 @@
     },
     {
       "id": "project-fraud-detection",
-      "description": "Abstract visualization of data and security for a fraud detection system.",
-      "imageUrl": "https://images.unsplash.com/photo-1488229297570-58520851e868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGF0YSUyMHNlY3VyaXR5fGVufDB8fHx8MTc2MTAxODU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "data security"
+      "description": "A digital banking system dashboard visualization, detecting anomalies in financial transactions, futuristic UI interface floating in a modern office environment, graphs, charts, and alerts subtly glowing, dark blue and neon blue highlights, 16:9 landscape, sleek, professional, minimal, futuristic.",
+      "imageUrl": "https://images.unsplash.com/photo-1611142255723-c9cc8d688a40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaW5hbmNpYWwlMjBzZWN1cml0eXxlbnwwfHx8fDE3NjExNDc2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "financial security"
     },
     {
       "id": "project-littering-management",
-      "description": "Image representing computer vision detecting trash on a street.",
-      "imageUrl": "https://images.unsplash.com/photo-1649877508777-1554357604eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wdXRlciUyMHZpc2lvbnxlbnwwfHx8fDE3NjEwNjk4Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "computer vision"
+      "description": "A futuristic AI-powered environmental monitoring system, detecting litter from moving vehicles, futuristic city street in the background, abstract digital overlays showing detection zones, dark blue neon theme, 16:9 landscape, minimal design, subtle glowing lines, high-tech feel, professional, modern.",
+      "imageUrl": "https://images.unsplash.com/photo-1744230673231-865d54a0aba4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxBSSUyMG1vbml0b3Jpbmd8ZW58MHx8fHwxNzYxMTQ3NjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "AI monitoring"
     },
     {
       "id": "project-expense-tracker",
-      "description": "A clean UI showing charts and graphs for an expense tracker.",
-      "imageUrl": "https://images.unsplash.com/photo-1554260570-c7068c223285?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaW5hbmNpYWwlMjBhcHB8ZW58MHx8fHwxNzYxMDY5ODI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "financial app"
+      "description": "A modern personal finance dashboard, showing expense analytics and billing, abstract charts and graphs floating in a digital interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1748439435495-722cc1728b7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaW5hbmNlJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2MTEzODQzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "finance dashboard"
     }
   ]
 }

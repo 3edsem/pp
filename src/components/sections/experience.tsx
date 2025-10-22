@@ -1,4 +1,10 @@
-import { GraduationCap, Briefcase, Rocket, Star, Sparkles } from "lucide-react";
+import {
+  GraduationCap,
+  Briefcase,
+  Rocket,
+  Star,
+  Sparkles,
+} from "lucide-react";
 import { AnimatedDiv } from "../animated-div";
 import {
   Card,
@@ -53,37 +59,42 @@ export function ExperienceSection() {
           </p>
         </div>
 
-        <div className="max-w-3xl mx-auto flex flex-col gap-8">
-          {timelineEvents.map((event, index) => (
-            <AnimatedDiv
-              key={index}
-              animation="fade-in-up"
-              delay={`${index * 150}ms`}
-            >
-              <Card className="bg-card/60 backdrop-blur-sm border-primary/20 transition-all duration-300 hover:shadow-xl hover:border-primary/40 hover:-translate-y-1">
-                <CardHeader>
-                  <div className="flex items-center gap-4">
-                    <div className="bg-primary/10 text-primary p-3 rounded-full">
-                      <event.icon className="w-6 h-6" />
+        <div className="relative max-w-3xl mx-auto">
+          <div className="absolute left-1/2 -translate-x-1/2 h-full w-0.5 bg-border/50"></div>
+          <div className="space-y-12">
+            {timelineEvents.map((event, index) => (
+              <AnimatedDiv
+                key={index}
+                animation="fade-in-up"
+                delay={`${index * 150}ms`}
+                className="relative"
+              >
+                <div className="absolute left-1/2 -translate-x-1/2 mt-3 h-4 w-4 rounded-full bg-primary border-4 border-background shadow-md"></div>
+                <Card className="md:w-11/12 ml-auto bg-card/60 backdrop-blur-sm border-primary/20 transition-all duration-300 hover:shadow-xl hover:border-primary/40 hover:-translate-y-1 even:mr-auto even:ml-0 md:even:text-right">
+                  <CardHeader className="md:even:flex-row-reverse">
+                    <div className="flex items-center gap-4 md:even:flex-row-reverse">
+                      <div className="bg-primary/10 text-primary p-3 rounded-full shrink-0">
+                        <event.icon className="w-6 h-6" />
+                      </div>
+                      <div>
+                        <CardTitle className="text-xl font-semibold text-foreground">
+                          {event.title}
+                        </CardTitle>
+                        <p className="text-sm text-accent font-medium tracking-wider">
+                          {event.duration}
+                        </p>
+                      </div>
                     </div>
-                    <div>
-                      <CardTitle className="text-xl font-semibold text-foreground">
-                        {event.title}
-                      </CardTitle>
-                      <p className="text-sm text-accent font-medium tracking-wider">
-                        {event.duration}
-                      </p>
-                    </div>
-                  </div>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground leading-relaxed">
-                    {event.description}
-                  </p>
-                </CardContent>
-              </Card>
-            </AnimatedDiv>
-          ))}
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground leading-relaxed">
+                      {event.description}
+                    </p>
+                  </CardContent>
+                </Card>
+              </AnimatedDiv>
+            ))}
+          </div>
         </div>
 
         <AnimatedDiv

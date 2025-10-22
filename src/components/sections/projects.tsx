@@ -35,16 +35,15 @@ const ProjectCard = ({ project, index }: { project: (typeof projects)[0], index:
 
   return (
     <AnimatedDiv delay={`${index * 150}ms`}>
-        <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+        <Card className="flex flex-col h-full overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1 group">
         {projectImage && (
-            <div className="aspect-video overflow-hidden">
+            <div className="aspect-video overflow-hidden relative">
                 <Image
                     src={projectImage.imageUrl}
                     alt={project.title}
-                    width={600}
-                    height={400}
+                    fill
                     data-ai-hint={projectImage.imageHint}
-                    className="w-full h-full object-cover"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
             </div>
         )}

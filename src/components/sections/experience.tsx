@@ -1,5 +1,6 @@
 import { Briefcase, Cpu, GraduationCap } from "lucide-react"
 import { AnimatedDiv } from "../animated-div"
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "../ui/card";
 
 const timelineEvents = [
   {
@@ -37,17 +38,25 @@ export function ExperienceSection() {
           <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
           <div className="space-y-12">
             {timelineEvents.map((event, index) => (
-              <AnimatedDiv key={index}>
-                <div className="relative flex items-start gap-6 group">
-                  <div className="w-8 h-8 absolute left-4 md:left-1/2 -translate-x-1/2 bg-background border-2 border-primary rounded-full flex items-center justify-center z-10 transition-transform duration-300 group-hover:scale-110">
-                    <event.icon className="w-4 h-4 text-primary" />
-                  </div>
-                  <div className={`w-full md:w-1/2 p-4 rounded-lg bg-card/50 shadow-sm transition-all duration-300 group-hover:shadow-md ${index % 2 === 0 ? 'md:ml-auto md:text-left' : 'md:mr-auto md:text-left md:ml-0'}`}>
-                    <div className="ml-10 md:ml-0">
-                      <p className="text-sm text-muted-foreground">{event.date}</p>
-                      <h3 className="text-lg font-semibold mt-1">{event.title}</h3>
-                      <p className="text-sm text-muted-foreground mt-1">{event.description}</p>
+              <AnimatedDiv key={index} animation="fade-in-up" delay={`${index * 150}ms`}>
+                <div className={`relative flex items-start md:gap-8 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                  <div className="absolute left-4 md:left-1/2 -translate-x-1/2 bg-background p-1.5 rounded-full border-2 border-primary z-10">
+                    <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
+                        <event.icon className="w-5 h-5 text-primary" />
                     </div>
+                  </div>
+                  <div className="w-full md:w-1/2 ml-16 md:ml-0">
+                    <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+                      <CardHeader>
+                        <div className="flex items-center justify-between">
+                            <CardTitle className="text-xl">{event.title}</CardTitle>
+                            <p className="text-sm text-muted-foreground">{event.date}</p>
+                        </div>
+                      </CardHeader>
+                      <CardContent>
+                        <CardDescription>{event.description}</CardDescription>
+                      </CardContent>
+                    </Card>
                   </div>
                 </div>
               </AnimatedDiv>

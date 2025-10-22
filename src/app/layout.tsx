@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Open_Sans } from "next/font/google";
+import { Poppins, Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/toaster";
@@ -11,10 +11,10 @@ const poppins = Poppins({
   weight: ["700"],
   variable: "--font-poppins" 
 });
-const openSans = Open_Sans({ 
+const inter = Inter({ 
   subsets: ["latin"], 
   weight: ["500"],
-  variable: "--font-open-sans" 
+  variable: "--font-inter" 
 });
 
 export const metadata: Metadata = {
@@ -29,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${poppins.variable} ${openSans.variable} font-body antialiased`}>
+      <body className={`${poppins.variable} ${inter.variable} font-body antialiased`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

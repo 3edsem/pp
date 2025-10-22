@@ -3,14 +3,14 @@ import { AnimatedDiv } from "../animated-div";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-16 sm:py-20">
+    <section id="about" className="py-10 sm:py-12">
       <AnimatedDiv className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center relative inline-block left-1/2 -translate-x-1/2">
           About Me
           <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-24 h-1 bg-accent rounded-full"></span>
         </h2>
         
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
             <div className="md:col-span-1 flex justify-center">
                 <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-primary/50">
                     <Image 

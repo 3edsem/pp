@@ -47,7 +47,7 @@ const timelineEvents = [
 
 export function ExperienceSection() {
   return (
-    <section id="experience" className="py-16 sm:py-20">
+    <section id="experience" className="py-10 sm:py-12">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold relative inline-block">

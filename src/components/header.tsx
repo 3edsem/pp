@@ -61,7 +61,7 @@ export function Header() {
           <ThemeToggle />
         </div>
         <div className="md:hidden flex items-center gap-2">
-          <ThemeToggle />
+          
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
@@ -81,6 +81,9 @@ export function Header() {
               <div className="p-6 h-full flex flex-col">
                 <div className="flex flex-col gap-6 mt-8">
                   <NavLinks className="flex-col items-start gap-4" />
+                </div>
+                <div className="mt-auto flex justify-center">
+                  <ThemeToggle />
                 </div>
               </div>
             </SheetContent>

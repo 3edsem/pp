@@ -3,7 +3,7 @@ import { AnimatedDiv } from "../animated-div";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-24 sm:py-32">
+    <section id="about" className="py-16 sm:py-20">
       <AnimatedDiv className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center relative inline-block left-1/2 -translate-x-1/2">
           About Me

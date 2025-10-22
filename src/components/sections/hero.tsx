@@ -12,7 +12,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { ContactForm } from "../contact-form";
-import { ChevronDown, FileText, Phone } from "lucide-react";
+import { FileText, Phone } from "lucide-react";
 import { AnimatedDiv } from "../animated-div";
 
 export function HeroSection() {
@@ -68,15 +68,6 @@ export function HeroSection() {
           </AnimatedDiv>
         </div>
       </div>
-
-       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20">
-            <a href="#about" aria-label="Scroll to about section">
-                <div className="flex flex-col items-center gap-1 text-foreground/80 animate-scroll-down">
-                    <span className="text-xs tracking-widest">Scroll to Explore</span>
-                    <ChevronDown className="w-5 h-5" />
-                </div>
-            </a>
-        </div>
     </section>
   );
 }

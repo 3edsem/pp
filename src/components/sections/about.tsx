@@ -41,13 +41,7 @@ export function AboutSection() {
             <div className="md:col-span-2 text-center md:text-left">
                 <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
                     <p>
-                        I’m Shashank, a passionate Python Backend Developer with a focus on building efficient, scalable, and intelligent systems.
-                    </p>
-                    <p>
-                        I specialize in creating reliable REST APIs using Flask and FastAPI, integrating machine learning models, and deploying them on Google Cloud and Vertex AI.
-                    </p>
-                    <p>
-                        I love exploring new technologies, understanding how systems work, and turning ideas into impactful digital solutions.
+                        I’m Shashank, a passionate Python Backend Developer focused on building efficient, scalable, and intelligent systems. I specialize in creating reliable REST APIs and turning ideas into impactful digital solutions.
                     </p>
                     <p className="text-lg text-foreground font-semibold italic">
                         My motto is simple — 💡 Think. 💻 Code. 🚀 Deploy.

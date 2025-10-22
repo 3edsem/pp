@@ -1,36 +1,44 @@
-import { Briefcase, Cpu, GraduationCap, Rocket } from "lucide-react"
+import { GraduationCap, Briefcase, Rocket, Star, Sparkles } from "lucide-react"
 import { AnimatedDiv } from "../animated-div"
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from "../ui/card";
-import { Badge } from "../ui/badge";
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "../ui/card";
 
 const timelineEvents = [
   {
     icon: GraduationCap,
-    date: "2020 - Present",
-    title: "B.E. in Computer Science",
-    description: "Studying Computer Science and Engineering at East West Institute of Technology, Bangalore.",
-    tags: ["Data Structures", "Algorithms", "Java", "C++"],
+    date: "2020 – Present",
+    title: "Academic Journey",
+    description: [
+        "B.E. in Computer Science & Engineering at East West Institute of Technology, Bangalore.",
+        "Completed Diploma in Computer Science at Government Polytechnic College.",
+        "Developed strong foundation in algorithms, software design, and backend systems.",
+    ]
   },
   {
     icon: Briefcase,
-    date: "Internship",
-    title: "Python Backend Developer",
-    description: "Interned as a Python developer, focusing on building and maintaining REST APIs.",
-    tags: ["Python", "Flask", "FastAPI", "SQL", "REST API"],
+    date: "2022 – 2024",
+    title: "Backend Development Experience",
+    description: [
+        "Worked on building scalable REST APIs using Flask and FastAPI.",
+        "Implemented machine learning–powered systems and deployed models using Google Cloud & Vertex AI."
+    ],
   },
   {
-    icon: Cpu,
-    date: "Project",
-    title: "ML Fraud Detection",
-    description: "Developed a real-time, ML-based system to identify fraudulent transactions.",
-    tags: ["Machine Learning", "Scikit-learn", "Pandas", "Python"],
+    icon: Rocket,
+    date: "2024 – Present",
+    title: "Personal Projects & Innovation",
+    description: [
+        "Worked on projects like Smart Financial Fraud Detection, Littering Management System, and Expense Tracker & Billing Automation.",
+        "Focusing on building real-world solutions through AI and backend intelligence."
+    ],
   },
   {
-    icon: Cpu,
-    date: "Project",
-    title: "Littering Management System",
-    description: "An image recognition model to detect littering from vehicles and help keep spaces clean.",
-    tags: ["Computer Vision", "TensorFlow", "OpenCV", "FastAPI"],
+    icon: Star,
+    date: "2025 & Beyond",
+    title: "Future Goals",
+    description: [
+        "Continuing to explore AI, cloud infrastructure, and scalable backend design.",
+        "My goal is to create systems that make a meaningful impact."
+    ],
   },
 ];
 
@@ -38,56 +46,53 @@ export function ExperienceSection() {
   return (
     <section id="experience" className="py-24 sm:py-32">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">My Tech Journey</h2>
-        <div className="relative max-w-3xl mx-auto">
-          {/* Timeline Line */}
-          <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 h-full w-0.5 bg-border" aria-hidden="true"></div>
+        <h2 className="text-3xl md:text-4xl font-bold text-center relative inline-block left-1/2 -translate-x-1/2">
+          Experience & My Journey
+          <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-accent rounded-full shadow-[0_0_12px_theme(colors.accent)]"></span>
+        </h2>
 
-          <div className="space-y-12">
+        <div className="relative max-w-3xl mx-auto mt-20">
+          {/* Timeline Line */}
+          <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-0 h-full w-0.5 bg-border/50 shadow-[0_0_12px_theme(colors.accent/50)]" aria-hidden="true"></div>
+
+          <div className="space-y-16">
             {timelineEvents.map((event, index) => (
               <AnimatedDiv key={index} animation="fade-in-up" delay={`${index * 150}ms`}>
-                <div className={`relative flex items-start md:gap-8 ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}>
+                <div className={`relative flex items-start gap-8 ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
                   {/* Icon */}
-                  <div className="absolute left-4 md:left-1/2 -translate-x-1/2 bg-background p-1.5 rounded-full border-2 border-primary z-10 transition-transform duration-300 hover:scale-110">
-                    <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
-                        <event.icon className="w-5 h-5 text-primary" />
+                  <div className="absolute left-4 md:left-1/2 -translate-x-1/2 bg-background p-2 rounded-full border-2 border-primary z-10 transition-all duration-300 hover:scale-110 hover:shadow-[0_0_20px_theme(colors.primary/60)]">
+                    <div className="w-8 h-8 flex items-center justify-center">
+                        <event.icon className="w-6 h-6 text-primary" />
                     </div>
                   </div>
                   {/* Card */}
-                  <div className="w-full md:w-1/2 ml-16 md:ml-0">
-                    <Card className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex flex-col h-full">
+                  <div className="w-full md:w-1/2 ml-20 md:ml-0">
+                    <Card className="bg-card/60 backdrop-blur-sm border-primary/20 transition-all duration-300 hover:shadow-xl hover:border-primary/40 hover:-translate-y-1">
                       <CardHeader>
-                        <div className="flex items-center justify-between">
-                            <CardTitle className="text-xl">{event.title}</CardTitle>
-                            <p className="text-sm text-muted-foreground">{event.date}</p>
+                        <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2">
+                            <CardTitle className="text-xl text-foreground">{event.title}</CardTitle>
+                            <p className="text-sm text-accent font-semibold tracking-wider">{event.date}</p>
                         </div>
                       </CardHeader>
-                      <CardContent className="flex-grow">
-                        <CardDescription>{event.description}</CardDescription>
-                      </CardContent>
-                      <CardFooter>
-                        <div className="flex flex-wrap gap-2">
-                            {event.tags.map(tag => (
-                                <Badge key={tag} variant="secondary" className="bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary-foreground/80 border-primary/20 border">{tag}</Badge>
+                      <CardContent>
+                        <ul className="space-y-2 text-muted-foreground list-disc pl-4">
+                            {event.description.map((item, i) => (
+                                <li key={i}>{item}</li>
                             ))}
-                        </div>
-                      </CardFooter>
+                        </ul>
+                      </CardContent>
                     </Card>
                   </div>
                 </div>
               </AnimatedDiv>
             ))}
-             {/* Starting Point */}
+             
              <AnimatedDiv animation="fade-in-up" delay={`${timelineEvents.length * 150}ms`}>
-                <div className="relative flex items-start md:gap-8 md:flex-row-reverse">
-                    <div className="absolute left-4 md:left-1/2 -translate-x-1/2 bg-background p-1.5 rounded-full border-2 border-accent z-10">
-                        <div className="w-8 h-8 bg-accent/10 rounded-full flex items-center justify-center">
-                            <Rocket className="w-5 h-5 text-accent" />
-                        </div>
-                    </div>
-                    <div className="w-full md:w-1/2 ml-16 md:ml-0 flex items-center justify-center">
-                        <p className="text-muted-foreground font-semibold">My journey begins...</p>
-                    </div>
+                <div className="text-center pt-12">
+                  <p className="text-xl font-semibold text-foreground flex items-center justify-center gap-3">
+                    The journey continues... 
+                    <Sparkles className="w-5 h-5 text-accent animate-pulse" />
+                  </p>
                 </div>
              </AnimatedDiv>
           </div>

@@ -108,7 +108,7 @@ export function ExperienceSection() {
                   </CardHeader>
                   <CardContent>
                     <p
-                      className={`text-muted-foreground leading-relaxed ${
+                      className={`text-muted-foreground leading-relaxed whitespace-pre-wrap ${
                         index % 2 !== 0 ? "md:text-right" : ""
                       }`}
                     >
